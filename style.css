@@ -1,0 +1,952 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css');
+@font-face {
+    font-family: 'Suit';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-Thin.woff2') format('woff2');
+    font-weight: 100;
+    font-display: swap;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@200..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap');
+
+@font-face {
+    font-family: 'BookkMyungjo';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302@1.0/BookkMyungjo-Lt.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+
+li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+    display: inline-block;
+}
+
+img{
+    display: block;
+}
+
+body{
+    font-family: 'Suit';
+
+}
+
+h1{
+    font-size: 70px;
+    font-weight: 100;
+}
+
+h2{ 
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    text-align: center;
+    margin: 40px 0 40px;
+}
+
+h4{
+    text-align: center;
+    font-size: 18px;
+    text-transform: uppercase;
+    font-weight: 900;
+}
+
+h3{
+    font-size: 18px;
+    font-weight: 900;
+}
+p{
+    font-size: 14px;
+    font-weight: 800;
+    opacity: 0.7;
+}
+
+section{
+    margin: 0 auto;
+}
+
+.container{
+    max-width: 1420px;
+    width: 90%;
+    margin: 0 auto 45px;
+}
+
+/* HEDAER 부분 */
+header{
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 100;
+    width: 100%;
+    color: white;
+    background-image: linear-gradient(rgba(0,0,0,0.8), transparent 90%);
+    height: 60px;
+}
+header .container{
+    max-width: 1920px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    font-size: 16px;
+    font-weight: 800;
+}
+header i{
+    font-size: 23px;
+}
+header .logo
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header .menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+header .menu-2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:30px;
+}
+
+
+
+@media(max-width:1000px){
+    header .menu{
+        display: none;
+    }
+    header{
+        background-color: black;
+    }
+    header .container{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 60px;
+    }
+    header .login{
+        display: none;
+    }
+    header .join{
+        display: none;
+    }
+}   
+
+/* FOOTER 부분 */
+
+
+footer{
+    background-color: #857563;
+    padding: 30px 0px 0px;
+}
+footer img{
+    width: auto;
+}
+footer .row{
+    width: 100%;
+    align-items: center;
+    gap:30px;
+    color: white;
+}
+
+footer .row1{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    
+}
+footer .row1 p{
+    position: absolute;
+    left: 50px;
+    bottom: 20%;
+}
+footer .row1 .item{
+    border-right: 1px solid #a4988a;
+    padding: 30px 50px;
+    height: 100px;
+}
+
+footer .row1 .item a{
+    font-size: 30px;
+    font-weight: 700;
+}
+
+footer .row1 .item2{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+footer .row2{
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    background-color: black;
+}
+
+footer .row2 ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:30px;
+    font-weight: 600;
+}
+
+
+@media(max-width:1000px){
+    footer .row1{
+        grid-template-columns: 1fr;
+    }
+    footer .row1 .item{
+        height: auto;
+        border-right: none;
+    }
+
+    footer .row1 .item1 {
+        order:5;
+        position: absolute;
+        bottom: 20%;
+        left: 50%;
+    }
+
+    footer .row1 p{
+        display: none;
+    }
+    footer .row2{
+        height: 130px;
+    }
+
+    footer .row2 ul{
+        flex-wrap: wrap;
+    }
+
+}
+
+
+
+/* MAIN 부분 */
+
+main{
+    height: 100vh;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+main img{
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+}
+
+main .bg{
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(transparent 40%, rgba(0,0,0,0.7));
+    
+
+}
+main .text-box h1{
+    font-family: "Playfair Display", serif;
+}
+
+main .text-box span{ 
+    font-family: "Noto Serif KR", serif;
+    font-weight: 600;
+    font-size: 65px;
+}
+
+main .text-box{
+    position: absolute;
+    left: 50%;
+    top: 100%;
+    color: white;
+    transform: translate(-50%,-120%);
+    text-align: center;
+}
+
+main button{
+    border-color: white;
+    color: white;
+    padding: 10px 20px 10px;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+main p{
+    margin-bottom: 30px;
+    font-weight: 600;
+    line-height: 24px;
+    opacity: 1;
+}
+
+@media(max-width:1000px){}
+
+/* SECTION 1 / Find Your Tea */
+
+.section1{
+    margin-top:150px;
+    margin-bottom:180px;
+
+}
+.section1 .container{
+    display: flex;
+    gap: 150px;
+    align-items: center;
+    justify-content: center;
+}
+
+.section1 .item{
+    text-align: center;
+}
+
+.section1 .item img{
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.section1 .item h4{
+    margin-bottom: 20px;
+}
+
+.section1 .item p{
+    opacity: 1;
+}
+
+@media(max-width:1000px){
+    .section1 .container{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap:10px;
+    
+    }
+    .section1 .item img{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto;
+        
+    }
+}
+
+/* SECTION 2 제품 안내 */
+.section2 .container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: center;
+    align-items:start;
+    gap:20px;
+}
+
+.section2 .img-box{
+    overflow: hidden;
+}
+
+.section2 img{
+    width: 100%;
+    object-fit: cover;
+    height: 100%;
+    transition: 0.5s;
+    overflow: hidden;
+}
+.section2 .best{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 5px 20px 5px;
+    background-color: #3d322f;
+    color: white;
+    font-weight: 600;
+    opacity: 0.7;
+}
+.section2 .item .text{
+    margin: 20px 0px 40px;
+    overflow: hidden;
+    height: 100px;
+    line-height: 25px;
+    
+}
+
+
+.section2 img:hover{
+    scale: 1.1;
+}
+
+@media(max-width:1000px){
+    .section2 .container{
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+/* SECTION 3 이벤트 배너 */
+.section3{
+    display: none;
+}
+.section3 .container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap:30px;
+    box-sizing: border-box;
+}
+
+.section3 .img-box{
+    display: none;
+}
+.section3 .item{
+    box-sizing: border-box;
+    width: 700px;
+    height: 450px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.section3 .text-box1 p{
+    margin-bottom: 40px;
+}
+
+.section3 button{
+    border-radius: 30px;
+    padding: 5px 20px;
+    background-color: #c2c2c2;
+    font-weight: 700;
+}
+
+.section3 .item h4{
+    font-size: 22px;
+    font-weight: 900;
+    margin-bottom: 30px;
+}
+
+.section3 .item1{
+    background-color: #2a1e15;
+    color: white;
+    padding: 0px 30px 0px 0px;
+}
+
+.section3 .item2{
+    background-color: #79a53f;
+    gap:20px;
+    color: white;
+    padding: 0px 0px 0px 80px;
+}
+
+@media(max-width:1000px){
+    .section3 .container{
+        margin-bottom: 100px;
+    }
+
+    .section3 .img-box{
+        display: block;
+        object-fit: cover;
+    }
+
+    .section3 .text-box{
+        display: none;
+    }
+    .section3 .banner{
+        display: none;
+    }
+    .section3 .item{
+        height: 110%;
+        width: 100%;
+        border-radius: 30px;
+        display: block;
+    }
+    .section3 .item2 img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .section3 .item img{
+        width: 90%;
+        margin-bottom: 20px;
+        transform: translate(0 -50%);
+    } 
+    .section3 .text-box1 h4{
+        text-align: right;
+    }
+
+    .section3 .text-box1 p{
+        text-align: right;
+        margin-bottom: 20px;;
+    }
+
+}
+
+
+/* SECTION 4 띠배너 */
+
+.section4{
+    margin:100px 0 200px;
+}
+.section4 .container{
+    width: 100%;
+
+}
+.section4 .container .mobile{
+    display: none;
+}
+@media(max-width:1000px){
+    .section4 .container .desk{
+        display: none;
+    }
+    .section4 .container .mobile{
+        display: block;
+        width: 100%;
+    }
+}
+
+
+/* SECTION 5 LOOK BOOK */
+.section5{
+    width: 100%;
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 150px;
+}
+
+.section5 .bg{
+    display: none;
+    background-color: white;
+    opacity: 0.7;
+    width: 90%;
+    height: 90%;
+
+}
+.section5 .left img{
+    height: 90vh;
+}
+.section5 h1{
+    font-family: "Bodoni Moda", serif;
+    font-weight: 600;
+    text-align: center;
+    font-size: 50px;
+    color: #666666;
+}
+
+.section5 .right{
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    flex-direction: column;
+}
+
+
+.section5 .right .img-box{
+    text-align: right;
+    margin-bottom: 50px;
+}
+
+.section5 .right .img-box p{
+     padding-top: 10px;
+    box-sizing: border-box;
+    font-size: 18px;
+}
+
+.section5 .right img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section5 .right .text-box{
+    text-align: center;
+    font-family: 'BookkMyungjo';
+}
+
+.section5 .right .text-box h4{
+    margin-bottom: 50px;
+    color: #999999;
+}
+
+.section5 .right .text-box p{
+    font-size: 20px;
+    line-height: 30px;
+
+}
+
+@media(max-width:1000px){
+    .section5{
+        grid-template-columns: 1fr;
+    }
+
+    .section5 .left{
+        height: 100vh;
+    }
+    .section5 .left img{
+        width: 100%;
+        height: 100vh;
+    }
+    .section5 .bg{
+        display: block;
+        position: absolute;
+        height: 800px;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+    }
+    
+    .section5 .right{
+        width: 100%;
+        height: 100vh;
+        position: absolute;
+        left: 50% ;
+        top: 50%;
+        transform: translate(-50%,-50%);
+        box-sizing: border-box;
+
+    }
+
+    .section5 .right .section-title{
+        margin-bottom: 20px;
+    }
+    }
+
+
+/* SECTION 6 ONEDAYCLASS */
+.section6 {
+    background-image: url(img/onedayclass.png);
+    height: 544px;
+    object-fit: cover;
+    display: none;
+}
+
+.section6 h1{
+    text-align: center;
+    font-size: 40px;
+    font-weight: 600;
+    padding: 40px 0 30px;
+}
+
+.section6 .container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    text-align: center;
+}
+
+.section6 .img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    filter: brightness(0.9);
+}
+.section6 .box{
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.section6 .container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.section6 .item{
+    margin-bottom: 20px;
+}
+
+.section6 .btn{
+    position: absolute;
+    padding: 10px 40px;
+    background-color: #3d322f;
+    color: white;
+    left: 50%;
+    bottom: 10px;
+    font-size: 22px;
+    transform: translate(-50%, -50%);
+}   
+
+@media(max-width:1000px){
+    .section6{
+        background-image: none;
+        height: auto;
+
+    }
+    .section6 .container{
+        display: grid;
+        grid-template-columns: 1fr;
+        background-color: #f3f3f3;
+        padding: 30px 0px;
+        
+    }
+    .section6 .container img{
+        background-image: none;
+    }
+    .section6 .item{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap:40px;
+        padding: 0px 140px 0px;
+    }
+    .section6 .box{
+        width: 140px;
+        height: 140px;
+    }
+
+    .section6 button{
+        transform: translate(-50%);
+    }
+}
+
+@media(max-width:600px){
+    .section6{
+        height: auto;
+        padding: 30px 0 80px;
+    }
+    .section6 h1{
+        font-size: 26px;
+        padding: 20px 10px 30px;
+    }
+    .section6 .container{
+        height: auto;
+        background-image: none;
+        grid-template-columns: 1fr;
+    }
+
+    .section6 .item{
+        padding:0;
+        gap: 15px;
+    }
+}
+
+/* SECTION7 다양한 담차 이야기 */
+.section7{
+    margin:100px 0 150px;
+}
+.section7 .section-title{
+    margin: 100px 0 50px;
+}
+.section7 h1{
+    text-align: center;
+    font-size: 40px;
+    font-weight: 600;
+}
+.section7 .item h4{
+    line-height: 20px;
+}
+.section7 .container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:20px;
+    grid-auto-rows: 300px;
+}
+
+.section7 .item{
+    background-color: #857563;
+    transition: 0.5s;
+    overflow: hidden;
+}
+
+.section7 .item img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+
+}
+
+.section7 .text-box{
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: white;
+    padding: 30px;
+    box-sizing: border-box;
+    font-size: 16px;
+    line-height: 22px;
+}
+
+.section7 .text-box h4{
+    text-align: left ;
+    line-height: 40px;
+}
+
+.section7 button{
+    margin-top: 40px;
+    background-color: transparent;
+    color: white;
+    border: none;
+}
+
+
+.section7 .item1{
+    grid-row: 2 span;
+}
+
+.section7 .item3{
+    grid-row: 2 span;
+}
+
+.section7 .item4{
+    grid-row: 2 span;
+}
+
+
+.section7 .item:hover{
+    filter: brightness(0.9);
+}
+@media(max-width:1000px){
+    .section7 .container{
+        grid-auto-rows: 200px;
+    }
+    .section7 .item{
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .section7 img{
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .section7 .container{
+        grid-template-columns: 1fr;
+        grid-auto-row: 180px;
+    }
+}
+
+/* SECTION8 띠배너 이미지 */
+
+.section8{
+    box-sizing: border-box;
+    margin: 100px 0 100px;
+    height: 300px;
+    background-image: url(img/linebanner.png);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+/* SECTION9 매거진 */
+.section9{
+    width: 100%;
+    box-sizing: border-box;
+    margin:150px 0 150px;
+
+}
+.section9 .container{
+    width: 100%;
+    display: flex;
+    gap:20px;
+}
+
+.section9 .item{
+    text-transform: uppercase;
+    display: flex;
+    flex-direction: column;
+    border-bottom: 1px solid rgba(0,0,0,0.5);
+}
+
+.section9 .text-box{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    line-height: 22px;
+}
+
+.section9 .text-box h3{
+    margin-bottom: 10px;
+}
+.section9 .item2 .img-box{
+    order:10;
+}
+
+.section9 .item img{
+    transition: 0.5s;
+}
+
+.section9 .item2 .text-box{
+    order: 1;
+    border-top:1px solid rgba(0,0,0,0.5);
+    border-bottom: none;
+    padding-top: 20px;
+    box-sizing: border-box;
+    margin: 0 0 10px;
+}
+
+.section9 .item .img-box{
+    overflow: hidden;
+}
+.section9 .item img:hover{
+    scale: 1.1;
+}
+
+@media(max-width:1000px){
+.section9 .container{
+        display: flex;
+        flex-direction: column;
+}
+.section9 .item{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+.section9 .item .img-box{
+    overflow: hidden;
+}
+.section9 .item img{
+    width: 100%;
+}
+.section9 .item2 .text-box{
+    order: 5;
+    border-top: none;
+}
+.section9 .text-box{
+    font-size: 18px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+    .section9 .item2 .text-box{
+        order: 0;
+    }
+    .section9 .item2 .img-box{
+        order: 1;
+    }
+}
+
+@media(max-width:600px){
+    .section9 .container{
+        gap: 30px;
+    }
+    .section9 .item{
+        flex-direction: column;
+        gap:10px;
+    }
+
+    .section9 .item .img-box{
+        width: 100%;
+        order:0;
+    }
+}
+ 

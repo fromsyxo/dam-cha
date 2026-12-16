@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0,user-scalable-no">
+    <title>브랜드명
+    </title>
+    <link rel="icon" href="패비콘이미지">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css');
+
+        * {
+            position: relative;
+            padding: 0;
+            margin: 0;
+        }
+
+        .cs-1 h2 {
+            text-align: center;
+            margin: 20px 0;
+            font-weight: 500;
+        }
+
+        .cs-1 .container {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            text-align: center;
+            border: 1px solid black;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .cs-1 .container .item {
+            border: 0.5px solid #dddddd;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .cs-1 .container .item:hover {
+            background-color: black;
+            color: white;
+        }
+
+        .cs-1 .container .num {
+            font-size: 18px;
+            padding: 0 0 10px;
+            font-weight: 400;
+        }
+
+        .cs-1 .container p {
+            font-weight: 400;
+            font-size: 14px;
+        }
+
+
+        .cs-pop {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 999;
+            display: none;
+        }
+
+        .cs-pop .bg {
+            background-color: black;
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.4;
+        }
+
+        .cs-pop p {
+            font-size: 14px;
+            line-height: 22px;
+        }
+
+        .cs-pop .cont-group {
+            background-color: white;
+            padding: 40px;
+            box-sizing: border-box;
+            border: 1px solid black;
+            height: 700px;
+            position: fixed;
+            width: 600px;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            color: #333333;
+        }
+
+        .cs-pop .cont-group .cont {
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        .cs-pop h2 {
+            margin-bottom: 30px;
+            box-sizing: border-box;
+            font-size: 18px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        .cs-pop .x-btn {
+            position: absolute;
+            right: 20px;
+            top: 10px;
+            cursor: pointer;
+        }
+
+        @media(max-width:1300px) {
+            .cs-1 .container {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        @media(max-width:800px){
+            .cs-1 .container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <ul class="menu">
+                <li>제품안내</li>
+                <li>공지사항</li>
+                <li>이벤트</li>
+                <li>멤버쉽</li>
+                <li>고객센터</li>
+            </ul>
+            <div class="logo"><a href="#"></a><img src="img/logo.png" alt=""></div>
+            <div class="menu-2">
+                <li class="login">로그인</li>
+                <li class="join">회원가입</li>
+                <li><i class="fa-solid fa-magnifying-glass"></i></li>
+                <div class="cart"><li><i class="fa-solid fa-bag-shopping"></i></li></div>
+                <li><i class="fa-solid fa-bars"></i></li>
+            </div>
+        </div>
+    </header>
+
+    <section class="cs-1">
+        <h2>자주 찾는 질문</h2>
+        <div class="container">
+            <div class="item">
+                <div class="num">1</div>
+                <p>쓱 클럽은 무엇인가요?</p>
+            </div>
+            <div class="item">
+                <div class="num">2</div>
+                <p>쓱 클럽 월 적립 혜택을 자세히 알려주세요</p>
+            </div>
+            <div class="item">
+                <div class="num">3</div>
+                <p>쓱 클럽 월 할인 혜택을 자세히 알려주세요</p>
+            </div>
+            <div class="item">
+                <div class="num">4</div>
+                <p>쓱 클럽 티빙 자세한 내용을 알고싶어요</p>
+            </div>
+            <div class="item">
+                <div class="num">5</div>
+                <p>쓱 클럽 티빙 세부내용을 알고싶어요</p>
+            </div>
+            <div class="item">
+                <div class="num">6</div>
+                <p>쓱 새벽배송 서비스란 무엇인가요?</p>
+            </div>
+            <div class="item">
+                <div class="num">7</div>
+                <p>상품 교환/반품은 어떻게 이루어지나요?</p>
+            </div>
+            <div class="item">
+                <div class="num">8</div>
+                <p>보상 MONEY는 언제 지급 되나요?</p>
+            </div>
+            <div class="item">
+                <div class="num">9</div>
+                <p>배송비는 얼마인가요?</p>
+            </div>
+            <div class="item">
+                <div class="num">10</div>
+                <p>배송 지연이 되더라도 보상이 지급되지 않는 경우가 있나요?</p>
+            </div>
+        </div>
+    </section>
+    <div class="cs-pop">
+        <div class="bg"></div>
+        <div class="cont-group">
+            <div class="x-btn"><i class="fa-solid fa-x"></i></div>
+            <div class="wrap">
+                <div class="cont cont-1">
+                    <h2>1. 쓱클럽은 무엇인가요?</h2>
+                    <p>쓱7클럽은 SSG닷컴에서 쉽고 편리하게 쇼핑 혜택을 누릴 수 있는 멤버십 서비스입니다. <br>
+                        대표 혜택은 ‘장보기 7% 고정 적립’으로, 월 1회만 장보기를 해도 월 회비 이상의 적립 혜택을 받을 수 있습니다. <br>
+                        또한 패션·뷰티 등 라이프스타일 상품 구매 시 7% 할인 혜택이 제공되며, <br>
+                        한 번의 가입으로 티빙 구독 혜택까지 함께 이용할 수 있어 <br>
+                        일상 속 소비를 더욱 경제적으로 만들어주는 생활 밀착형 멤버십입니다. <br>
+                    </p>
+                </div>
+                <div class="cont cont-2">
+                    <h2>2. 쓱클럽 월 적립 혜택을 자세히 알려주세요.</h2>
+                    <p>쓱7클럽에 가입하시면 아래와 같은 혜택이 제공됩니다. <br>
+                        1. 장보기 제품 7% 적립 (주간배송, 새벽배송, 트레이더스배송)<br>
+                        2.식품군 제품 판매자 배송 3% 적립<br><br>
+                        ▶ 쓱7클럽 상세 혜택 보러가기<br><br>
+                        [적립/사용 유의사항]<br><br>
+                        -적립금은 배송이 완료된 상품에 한해 배송완료 후 SSG머니로 적립됩니다.<br>
+                        -일부 상품은 적립 대상에서 제외될 수 있습니다. 상품 상세 페이지와 주문 화면에서 쓱클럽 적립금을 꼭 확인해 주세요.<br>
+                        -월 누적 적립 한도는 5만원입니다. (예시 – 1월 25일 가입 시, 1월 적립 한도 5만원이며, 2월 적립한도 5만원)<br>
+                        - 적립된 SSG머니는 2년 이내 사용 가능합니다.<br><br>
+                        ※ 본 혜택은 당사 사정에 따라 변경/중단 될 수 있습니다.
+                    </p>
+                </div>
+                <div class="cont cont-3">
+                    <h2>3. 쓱클럽 월 할인 혜택을 자세히 알려주세요.</h2>
+                    <p>쓱7클럽에 가입하시면 아래와 같은 혜택이 제공됩니다.<br><br>
+                        1. 7% 할인 쿠폰 (4만원 이상 주문 시, 최대 1만원 할인) 매월 2장<br>
+                        2. 5% 할인 쿠폰 (2만원 이상 주문 시, 최대 2만원 할인) 매월 2장<br>
+                        ※ 신세계백화점몰, 신세계몰 등 라이프스타일 상품에 적용 가능합니다. (쓱7클럽 적립 대상 상품은 제외)<br><br>
+                        ▶ 쓱7클럽 상세 혜택 보러가기<br><br>
+                        [쿠폰 유의사항]<br>
+                        - 장바구니 쿠폰은 ‘결제페이지>할인혜택’ 단계에서 적용 가능하며, 각 쿠폰의 기준 금액 및 할인금액이 다르므로 사용 전 반드시 확인 해주시기 바랍니다.<br>
+                        - 쿠폰은 기타 할인 혜택(적립쿠폰, 카드쿠폰, 등급쿠폰 등)과 중복 적용되지 않으며, 할인액 및 배송비는 기준 금액에서 제외됩니다.<br>
+                        - 할인쿠폰은 일부 상품(상품권, 서비스상품, 행사상품, 특가상품 등)에는 적용되지 않으며,<br>
+                        주문 시 결제 페이지에서 쿠폰 확인이 되지 않을 경우, 해당 상품은 쿠폰 적용이 불가한 상품입니다.<br>
+                        - 쿠폰은 매월 1일 쿠폰함으로 자동 발급되며, 다운로드 받은 쿠폰의 사용 기간은 매월 말일과 본인의 멤버십 종료 도래일 중 더 가까운 기간입니다.<br>
+                        신규 가입 고객의 경우 가입한 순간에 쿠폰이 자동 발급되며, 서버 상황에 따라 약간의 시간차가 발생할 수 있습니다.<br>
+                        - 할인쿠폰을 사용하여 주문 후 부분 취소/반품 하셨을 때는 쿠폰이 재발급 되지 않습니다.(전체 취소/반품 시에만 재발급 가능)<br>
+                        - 재발급된 쿠폰의 유효기간이 종료된 경우, 재발급된 다음날 밤 12시까지 사용 가능합니다.<br>
+                        - 할인쿠폰은 쓱7클럽 정상 가입고객에 한해 발급됩니다. (간편회원, 사업자회원 제외)<br><br>
+                        ※ 본 혜택은 당사 사정에 따라 변경/중단 될 수 있습니다.
+                    </p>
+                </div>
+                <div class="cont cont-4">
+                    <h2>4. 쓱클럽+티빙’은 무엇인가요? 세부 내용을 알고 싶어요.</h2>
+                    <p>‘쓱7클럽+티빙(3,900원)’ 옵션을 선택하시면 <br>
+                        ‘쓱7클럽(2,900원)’ 의 모든 혜택을 동일하게 받으면서<br>
+                        티빙 무료이용 혜택을 추가로 누리실 수 있습니다.<br>
+                        [쓱7클럽 전용 티빙 이용권 세부 정보]<br>
+                        -화질 1080p, 모든 디바이스 시청 가능, 광고 있음, 동시 시청 2대, 프로필 4개, 콘텐츠 다운로드 15회<br>
+                        *이용권 세부 정보는 당사의 사정에 따라 추후 변경될 수 있어요.<br><br>
+                        ▶ 쓱7클럽 상세 혜택 보러가기
+                    </p>
+                </div>
+                <div class="cont cont-5">
+                    <h2>5. 쓱클럽+티빙’ 가입 후 티빙 혜택은 어떻게 이용할 수 있나요?</h2>
+                    <p>티빙 이용권은 MY SSG > 상단, 쓱7클럽 나의 혜택보기 > 나의 멤버십'에서 "티빙 계정 연결이 필요해요" 에서<br>
+                        로그인 및 연동을 완료해야 이용하실 수 있습니다.<br>
+                        (단, 한 번 쓱7클럽+티빙 아이디를 연동하면 다른 아이디로 연동 변경이 불가합니다.)<br><br>
+                        ※ 티빙 이용기간은 쓱7클럽 이용 기간과 동일합니다. (다음 쓱7클럽 정기결제일까지 이용 가능)<br><br>
+                        ▶ 티빙 연동 바로가기
+                    </p>
+                </div>
+                <div class="cont cont-6">
+                    <h2>6. [쓱 새벽배송] 쓱 새벽배송 서비스란 무엇인가요?</h2>
+                    <p>SSG.COM 쓱 새벽배송은 전날 마감시간 이전까지 주문하면 다음날 아침 약속드린 시간까지 배송해드리는 비대면 배송 서비스입니다. <br>
+                        아침에 일어나 받아 보실 때까지 신선도를 유지하도록 포장하여 안전하게 배송해 드립니다.<br>
+                        낮 시간에 쓱 주간배송 서비스를 이용하기 어려운 경우 쓱 새벽배송 서비스를 이용하시면 편리합니다.<br>
+                    </p>
+                </div>
+                <div class="cont cont-7">
+                    <h2>7. [쓱 주간배송/쓱 새벽배송] 상품의 교환/반품은 어떻게 이루어지나요?</h2>
+                    <p>교환/반품 접수는 [My SSG > 주문/배송 조회]에서 진행 가능합니다. <br><br>
+                        교환/반품하시는 상품은 받으신 그대로 포장하여 문 앞에 놓아주시면<br>
+                        선택하신 일정에 배송 기사가 방문하여 수거를 진행합니다.<br>
+                        (※ 택배 배송 상품은 박스 포장/밀봉해 주시면 1~2일내 수거 진행)<br><br>
+                        상품이 입고되면 2~3일내 검수 및 환불이 진행되며<br>
+                        교환 상품은 이용하시는 예약배송의 물류센터에 따라 맞교환 또는 선출고가 진행 됩니다.
+                    </p>
+                </div>
+                <div class="cont cont-8">
+                    <h2>8. [스타배송] 보상 SSG MONEY는 언제 지급 되나요?</h2>
+                    <p>도착보장일 이후에 상품이 배송되었을 경우 배송완료 시점에 SSG MONEY 1,000원을 즉시 지급 드립니다. <br>
+                        (단, 고객 귀책 및 천재지변 등의 경우는 보상 제외)<br><br>
+                        보상해 드리는 SSG MONEY는 적립 후 1년이내 사용이 가능하며 적립 여부는 'MY SSG > 나의 혜택 관리 > SSG MONEY' 에서 확인
+                        가능합니다.<br><br>
+                        ▶ SSG MONEY 확인하기<br><br>
+                        ※ 스타배송은 쓱배송 미운영 지역을 중심으로 운영하는 도착보장 서비스로 개편되었습니다.
+                    </p>
+                </div>
+                <div class="cont cont-9">
+                    <h2>9. 배송비는 얼마인가요?</h2>
+                    <p>배송비안내
+                    </p>
+                </div>
+                <div class="cont cont-10">
+                    <h2>10. [스타배송] 배송 지연이 되더라도 보상이 지급되지 않는 경우가 있나요?</h2>
+                    <p>스타배송은 '도착보장일' 보다 배송이 지연될 경우 SSG MONEY 1,000원을 보상 지급 드립니다. <br>
+                        단, 고객 귀책(고객 정보 오류, 고객 부재, 통화불가능 등), 천재지변 등의 경우 지급 대상에서 제외됩니다.<br><br>
+                        ※ 스타배송은 쓱배송 미운영 지역을 중심으로 운영하는 도착보장 서비스로 개편되었습니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+
+    $('.cs-pop .bg').click(function (){
+        $('.cs-pop').hide()
+    })
+
+    $('.cont-group .x-btn').click(function (){
+        $('.cs-pop').hide()
+    })
+
+    $('.cs-1 .container .item').click(function (){
+        n = $(this).index()
+        console.log(n)
+        $('.cs-pop').show()
+        $('.cs-pop .wrap .cont').hide()
+        $('.cs-pop .wrap .cont').eq(n).show()
+    })
+</script>
+</html>
